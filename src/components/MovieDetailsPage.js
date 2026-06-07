@@ -72,6 +72,7 @@ const MovieDetailsPage = () => {
   useEffect(() => {
     movieTrailer();
     movieMetaData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
   useEffect(() => {

@@ -69,6 +69,7 @@ const Main = () => {
       movieTrailer();
       movieMetaData();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [imdbId]);
 
   return (
